@@ -17,6 +17,10 @@
     },
     "android": {
       "package": "com.rafalpl.openbasket"
+    },
+    "version": "1.0.0",
+    "runtimeVersion": {
+      "policy": "appVersion"
     }
   }
 }
