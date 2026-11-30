@@ -22,6 +22,14 @@
     "runtimeVersion": {
       "policy": "appVersion"
     },
-    "owner": "rafal-pl"
+    "owner": "rafal-pl",
+    "extra": {
+      "eas": {
+        "projectId": "70ff0175-557c-43ff-9bc9-77615a8647fc"
+      }
+    },
+    "updates": {
+      "url": "https://u.expo.dev/70ff0175-557c-43ff-9bc9-77615a8647fc"
+    }
   }
 }
