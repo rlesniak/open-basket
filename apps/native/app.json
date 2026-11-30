@@ -7,7 +7,7 @@
       "bundler": "metro"
     },
     "name": "open-basket",
-    "slug": "open-basket",
+    "slug": "openbasket",
     "plugins": [
       "expo-font"
     ],
@@ -21,6 +21,7 @@
     "version": "1.0.0",
     "runtimeVersion": {
       "policy": "appVersion"
-    }
+    },
+    "owner": "rafal-pl"
   }
 }
