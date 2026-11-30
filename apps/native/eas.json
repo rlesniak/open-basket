@@ -7,8 +7,7 @@
     "development": {
       "developmentClient": true,
       "distribution": "internal",
-      "channel": "development",
-      "environment": "development"
+      "channel": "development"
     },
     "preview": {
       "distribution": "internal",
@@ -16,12 +15,16 @@
         "buildType": "apk"
       },
       "channel": "preview",
-      "environment": "preview"
+      "env": {
+        "EXPO_PUBLIC_SERVER_URL": "https://open-cart-git-develop-open-cart.vercel.app"
+      }
     },
     "production": {
       "autoIncrement": true,
       "channel": "production",
-      "environment": "production"
+      "env": {
+        "EXPO_PUBLIC_SERVER_URL": "https://open-cart-seven.vercel.app"
+      }
     }
   },
   "submit": {

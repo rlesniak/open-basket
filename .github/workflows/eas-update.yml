@@ -15,6 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       CHANNEL: ${{ github.event_name == 'push' && 'production' || 'preview' }}
+      EXPO_PUBLIC_SERVER_URL: ${{ github.event_name == 'push' && 'https://open-cart-seven.vercel.app' || 'https://open-cart-git-develop-open-cart.vercel.app' }}
     defaults:
       run:
         working-directory: apps/native
@@ -35,4 +36,4 @@ jobs:
       - name: Publish update
         env:
           MESSAGE: "${{ github.event_name == 'push' && github.event.head_commit.message || format('PR #{0}: {1}', github.event.pull_request.number, github.event.pull_request.title) }}"
-        run: eas update --channel "$CHANNEL" --environment "$CHANNEL" --message "$MESSAGE" --non-interactive
+        run: eas update --channel "$CHANNEL" --message "$MESSAGE" --non-interactive
